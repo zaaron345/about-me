@@ -1,6 +1,16 @@
 ---
 title: Welcome to Quartz
 ---
+# Hi 👋. My name is **Aaron**.
+I am....
 
-This is a blank Quartz installation.
-See the [documentation](https://quartz.jzhao.xyz) for how to get started.
+## My recent projects
+- Item 1 
+	1 2 3
+- Item 2
+- Item 3
+
+
+```query
+index
+```
